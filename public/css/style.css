@@ -1,0 +1,78 @@
+/* Az egész oldal */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f3f6f4;
+    color: #2d3a32;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* A fehér doboz */
+main {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 { text-align: center; }
+h2, h3 { color: #2f7d4f; }
+
+a {
+    color: #2f7d4f;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+/* Kereső */
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #c5d3ca;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #2f7d4f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover { background-color: #24623e; }
+
+/* Listák */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    border-bottom: 1px solid #e3ebe6;
+}
+
+/* Táblázat */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #e3ebe6;
+    text-align: left;
+}
+
+th { background-color: #e5f1ea; }
+
+.error { color: #b3261e; }
